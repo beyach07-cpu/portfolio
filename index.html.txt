@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saiba Fatima | Portfolio</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 0 1.2rem;
+        }
+        .container { max-width: 960px; margin: 0 auto; padding: 2.5rem 0 4rem; }
+        
+        /* Navbar */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-bottom: 2rem; border-bottom: 1px solid var(--border); margin-bottom: 2.5rem;
+        }
+        nav .logo { font-weight: 700; font-size: 1.2rem; color: var(--accent); }
+        nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; }
+        nav a:hover { color: var(--text); }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border: 1px solid var(--border); border-radius: 16px;
+            padding: 2.8rem 2.2rem; margin-bottom: 3rem;
+        }
+        .hero h1 { font-size: 2.4rem; margin-bottom: 0.4rem; }
+        .hero .role { color: var(--accent); font-size: 1.1rem; font-weight: 500; margin-bottom: 1rem; }
+        .hero p { color: #cbd5e1; max-width: 680px; margin-bottom: 1.6rem; }
+        .btn-group { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+        .btn {
+            padding: 0.65rem 1.3rem; border-radius: 8px; text-decoration: none;
+            font-weight: 500; font-size: 0.92rem; border: 1px solid var(--border);
+            color: var(--text); background: var(--card); transition: 0.2s;
+        }
+        .btn.primary { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+        .btn:hover { opacity: 0.9; transform: translateY(-1px); }
+
+        /* Sections */
+        section { margin-bottom: 3.2rem; }
+        h2 { font-size: 1.5rem; margin-bottom: 1.3rem; border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+
+        /* Projects Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+        .card {
+            background: var(--card); border: 1px solid var(--border);
+            border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;
+        }
+        .card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+        .card p { color: #cbd5e1; font-size: 0.92rem; margin-bottom: 1rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.1rem; }
+        .tag {
+            font-size: 0.78rem; color: var(--accent);
+            background: rgba(56, 189, 248, 0.12); padding: 0.2rem 0.6rem; border-radius: 6px;
+        }
+        .card-links a { color: var(--accent); text-decoration: none; font-size: 0.9rem; margin-right: 1rem; }
+        .card-links a:hover { text-decoration: underline; }
+
+        /* Skills */
+        .skills-wrap { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+        .skill {
+            background: var(--card); border: 1px solid var(--border);
+            padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.88rem;
+        }
+
+        /* Education & Experience */
+        .item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem; margin-bottom: 1rem; }
+        .item h3 { font-size: 1.08rem; }
+        .item span { color: var(--accent); font-size: 0.85rem; display: block; margin-bottom: 0.5rem; }
+        .item p { color: #cbd5e1; font-size: 0.92rem; }
+
+        /* Footer */
+        footer { text-align: center; color: var(--muted); font-size: 0.88rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">Saiba.dev</div>
+            <div>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Background</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <h1>Saiba Fatima</h1>
+            <div class="role">Quality Assurance Analyst • Computer Science Student • Digital Operations</div>
+            <p>
+                Detail-oriented Computer Science undergraduate focused on Manual Quality Assurance, software testing workflows, and user-centered web applications. Experienced in validating system reliability and managing end-to-end digital storefronts.
+            </p>
+            <div class="btn-group">
+                <a href="https://github.com/beyach07-cpu" target="_blank" class="btn primary">GitHub Profile</a>
+                <a href="https://linkedin.com" target="_blank" class="btn">LinkedIn</a>
+                <a href="mailto:your.email@example.com" class="btn">Email Me</a>
+            </div>
+        </div>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <div>
+                        <h3>AI Rozgar — Career & CV Matcher</h3>
+                        <p>Interactive career diagnostic platform that evaluates resumes against job requirements and generates tailored cover letters.</p>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">UX Design</span>
+                            <span class="tag">Functional Testing</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/beyach07-cpu/ai-rozgar" target="_blank">GitHub Repo →</a>
+                        <a href="https://ai-rozgar-znk7w8rxzixsz3xm6at.streamlit.app" target="_blank">Live Demo →</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Islamic vs Conventional Loan Checker</h3>
+                        <p>Financial comparison portal evaluating repayment schedules, total costs, and banking criteria across financing models.</p>
+                        <div class="tags">
+                            <span class="tag">FinTech Logic</span>
+                            <span class="tag">Validation</span>
+                            <span class="tag">Web App</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/beyach07-cpu" target="_blank">GitHub Repo →</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>NextGen University & Employee Portals</h3>
+                        <p>Multi-screen management systems for student results, course enrollment, and employee records with structured validation.</p>
+                        <div class="tags">
+                            <span class="tag">C# / .NET</span>
+                            <span class="tag">SQLite</span>
+                            <span class="tag">Manual QA</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/beyach07-cpu" target="_blank">GitHub Repo →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills & Tools</h2>
+            <div class="skills-wrap">
+                <span class="skill">Manual Quality Assurance</span>
+                <span class="skill">Test Case Design</span>
+                <span class="skill">Bug Tracking & Reporting</span>
+                <span class="skill">UAT & Regression Testing</span>
+                <span class="skill">Requirement Analysis</span>
+                <span class="skill">Git & GitHub</span>
+                <span class="skill">HTML & CSS</span>
+                <span class="skill">SQL / SQLite</span>
+                <span class="skill">C# / .NET</span>
+                <span class="skill">Python</span>
+                <span class="skill">MS Excel / Google Sheets</span>
+                <span class="skill">Canva & Visual Merchandising</span>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education & Experience</h2>
+            <div class="item">
+                <h3>Bachelor of Science in Computer Science (BSCS)</h3>
+                <span>2023 – Present</span>
+                <p>Coursework in Software Engineering, Database Systems, Computer Networks, and Human-Computer Interaction. Focused on software testing, UI/UX quality, and structured documentation.</p>
+            </div>
+            <div class="item">
+                <h3>Digital Storefront & Operations Manager</h3>
+                <span>2024 – Present</span>
+                <p>Managed international buyer communications, order verification, quality inspection, and visual brand campaigns across social platforms.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="item">
+                <p>Looking for QA internships, banking operations roles, or collaborative projects? Reach out directly via email at <strong>your.email@example.com</strong> or connect on GitHub.</p>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 Saiba Fatima • Hosted on GitHub Pages
+        </footer>
+    </div>
+</body>
+</html>
