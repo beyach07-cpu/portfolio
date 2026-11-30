@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tayyaba Ashraf | Portfolio</title>
+    <title>Tayyaba Ashraf | Graphic Designer Portfolio</title>
     <style>
         :root {
             --bg: #0f172a;
             --card: #1e293b;
             --text: #f8fafc;
             --muted: #94a3b8;
-            --accent: #38bdf8;
+            --accent: #f472b6;
+            --accent-secondary: #38bdf8;
             --border: #334155;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -21,67 +22,82 @@
             line-height: 1.6;
             padding: 0 1.2rem;
         }
-        .container { max-width: 960px; margin: 0 auto; padding: 2.5rem 0 4rem; }
+        .container { max-width: 980px; margin: 0 auto; padding: 2.5rem 0 4rem; }
         
         /* Navbar */
         nav {
             display: flex; justify-content: space-between; align-items: center;
             padding-bottom: 2rem; border-bottom: 1px solid var(--border); margin-bottom: 2.5rem;
         }
-        nav .logo { font-weight: 700; font-size: 1.2rem; color: var(--accent); }
-        nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; }
+        nav .logo { font-weight: 700; font-size: 1.25rem; color: var(--accent); letter-spacing: 0.5px; }
+        nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; transition: 0.2s; }
         nav a:hover { color: var(--text); }
 
         /* Hero */
         .hero {
             background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
             border: 1px solid var(--border); border-radius: 16px;
-            padding: 2.8rem 2.2rem; margin-bottom: 3rem;
+            padding: 3rem 2.4rem; margin-bottom: 3rem;
         }
-        .hero h1 { font-size: 2.4rem; margin-bottom: 0.4rem; }
-        .hero .role { color: var(--accent); font-size: 1.1rem; font-weight: 500; margin-bottom: 1rem; }
-        .hero p { color: #cbd5e1; max-width: 680px; margin-bottom: 1.6rem; }
-        .btn-group { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 0.4rem; }
+        .hero .role { color: var(--accent); font-size: 1.15rem; font-weight: 500; margin-bottom: 1rem; }
+        .hero p { color: #cbd5e1; max-width: 700px; margin-bottom: 1.8rem; }
+        .btn-group { display: flex; flex-wrap: wrap; gap: 0.9rem; }
         .btn {
-            padding: 0.65rem 1.3rem; border-radius: 8px; text-decoration: none;
-            font-weight: 500; font-size: 0.92rem; border: 1px solid var(--border);
+            padding: 0.7rem 1.4rem; border-radius: 8px; text-decoration: none;
+            font-weight: 600; font-size: 0.92rem; border: 1px solid var(--border);
             color: var(--text); background: var(--card); transition: 0.2s;
         }
         .btn.primary { background: var(--accent); color: #0f172a; border-color: var(--accent); }
-        .btn:hover { opacity: 0.9; transform: translateY(-1px); }
+        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
 
         /* Sections */
-        section { margin-bottom: 3.2rem; }
-        h2 { font-size: 1.5rem; margin-bottom: 1.3rem; border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+        section { margin-bottom: 3.4rem; }
+        h2 { font-size: 1.5rem; margin-bottom: 1.4rem; border-left: 4px solid var(--accent); padding-left: 0.8rem; }
 
         /* Projects Grid */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.3rem; }
         .card {
             background: var(--card); border: 1px solid var(--border);
-            border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;
+            border-radius: 12px; padding: 1.6rem; display: flex; flex-direction: column; justify-content: space-between;
+            transition: border-color 0.2s;
         }
-        .card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
-        .card p { color: #cbd5e1; font-size: 0.92rem; margin-bottom: 1rem; }
-        .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.1rem; }
+        .card:hover { border-color: var(--accent); }
+        .card h3 { font-size: 1.15rem; margin-bottom: 0.55rem; }
+        .card p { color: #cbd5e1; font-size: 0.92rem; margin-bottom: 1.1rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.2rem; }
         .tag {
             font-size: 0.78rem; color: var(--accent);
-            background: rgba(56, 189, 248, 0.12); padding: 0.2rem 0.6rem; border-radius: 6px;
+            background: rgba(244, 114, 182, 0.12); padding: 0.22rem 0.65rem; border-radius: 6px;
         }
-        .card-links a { color: var(--accent); text-decoration: none; font-size: 0.9rem; margin-right: 1rem; }
+        .card-links a { color: var(--accent-secondary); text-decoration: none; font-size: 0.9rem; font-weight: 500; }
         .card-links a:hover { text-decoration: underline; }
 
         /* Skills */
-        .skills-wrap { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+        .skills-wrap { display: flex; flex-wrap: wrap; gap: 0.65rem; }
         .skill {
             background: var(--card); border: 1px solid var(--border);
-            padding: 0.45rem 0.95rem; border-radius: 999px; font-size: 0.88rem;
+            padding: 0.5rem 1rem; border-radius: 999px; font-size: 0.88rem;
         }
 
-        /* Education & Experience */
-        .item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem; margin-bottom: 1rem; }
-        .item h3 { font-size: 1.08rem; }
+        /* Experience */
+        .item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; }
+        .item h3 { font-size: 1.1rem; }
         .item span { color: var(--accent); font-size: 0.85rem; display: block; margin-bottom: 0.5rem; }
         .item p { color: #cbd5e1; font-size: 0.92rem; }
+
+        /* Drive Highlight Box */
+        .drive-banner {
+            background: linear-gradient(135deg, rgba(244, 114, 182, 0.12), rgba(56, 189, 248, 0.12));
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.8rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
 
         /* Footer */
         footer { text-align: center; color: var(--muted); font-size: 0.88rem; padding-top: 2rem; border-top: 1px solid var(--border); }
@@ -92,91 +108,119 @@
         <nav>
             <div class="logo">Tayyaba Ashraf</div>
             <div>
-                <a href="#projects">Projects</a>
+                <a href="#work">Design Work</a>
                 <a href="#skills">Skills</a>
-                <a href="#education">Background</a>
+                <a href="#experience">Experience</a>
                 <a href="#contact">Contact</a>
             </div>
         </nav>
 
         <div class="hero">
             <h1>Tayyaba Ashraf</h1>
-            <div class="role">Quality Assurance & Web Portfolio • Detail-Oriented Problem Solver</div>
+            <div class="role">Graphic Designer • Visual Brand Identity & Social Media Creatives</div>
             <p>
-                Passionate about structured workflows, reliable systems, and clean user interfaces. Exploring opportunities in software quality, operations, and modern web presentation.
+                Creative Graphic Designer crafting clean brand identities, engaging social media posts, banners, posters, and marketing visuals. Focused on typography, color harmony, and visual storytelling that helps brands stand out.
             </p>
             <div class="btn-group">
-                <!-- Apna main link yahan lagayein -->
-                <a href="PASTE_YOUR_LINK_HERE" target="_blank" class="btn primary">Featured Link</a>
-                <a href="PASTE_YOUR_LINK_HERE" target="_blank" class="btn">GitHub</a>
-                <a href="PASTE_YOUR_LINK_HERE" target="_blank" class="btn">LinkedIn</a>
+                <a href="https://drive.google.com/drive/folders/1zmSeYaFFmMcXJ1MorJJ6p7ZA9fcL_Afi?usp=drive_link" target="_blank" class="btn primary">📂 Open Design Portfolio (Google Drive)</a>
+                <a href="#work" class="btn">Explore Work</a>
+                <a href="#contact" class="btn">Hire / Contact</a>
             </div>
         </div>
 
-        <section id="projects">
-            <h2>Featured Projects</h2>
+        <section id="work">
+            <h2>Featured Design Categories</h2>
             <div class="grid">
                 <div class="card">
                     <div>
-                        <h3>Featured Project 1</h3>
-                        <p>Add a short description of your project, what problem it solves, and the tools you used.</p>
+                        <h3>Brand Identity & Logo Design</h3>
+                        <p>Custom logos, color palettes, typography systems, and cohesive visual brand kits tailored for businesses and startups.</p>
                         <div class="tags">
-                            <span class="tag">HTML / CSS</span>
-                            <span class="tag">Testing</span>
-                            <span class="tag">UI Layout</span>
+                            <span class="tag">Logo Design</span>
+                            <span class="tag">Brand Kit</span>
+                            <span class="tag">Typography</span>
                         </div>
                     </div>
                     <div class="card-links">
-                        <a href="PASTE_YOUR_LINK_HERE" target="_blank">View Link →</a>
+                        <a href="https://drive.google.com/drive/folders/1zmSeYaFFmMcXJ1MorJJ6p7ZA9fcL_Afi?usp=drive_link" target="_blank">View Samples in Drive →</a>
                     </div>
                 </div>
 
                 <div class="card">
                     <div>
-                        <h3>Featured Project 2</h3>
-                        <p>Add details about your second project, workflow, or key deliverable here.</p>
+                        <h3>Social Media & Ad Creatives</h3>
+                        <p>Scroll-stopping Instagram posts, stories, carousel designs, promotional flyers, and digital campaign banners.</p>
                         <div class="tags">
-                            <span class="tag">Documentation</span>
-                            <span class="tag">Workflow</span>
+                            <span class="tag">Social Media</span>
+                            <span class="tag">Campaigns</span>
+                            <span class="tag">Canva / Adobe</span>
                         </div>
                     </div>
                     <div class="card-links">
-                        <a href="PASTE_YOUR_LINK_HERE" target="_blank">View Link →</a>
+                        <a href="https://drive.google.com/drive/folders/1zmSeYaFFmMcXJ1MorJJ6p7ZA9fcL_Afi?usp=drive_link" target="_blank">View Samples in Drive →</a>
                     </div>
                 </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Posters, Flyers & Print Layouts</h3>
+                        <p>High-resolution event posters, brochures, product packaging mockups, and business stationery with balanced composition.</p>
+                        <div class="tags">
+                            <span class="tag">Print Design</span>
+                            <span class="tag">Layout</span>
+                            <span class="tag">Mockups</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://drive.google.com/drive/folders/1zmSeYaFFmMcXJ1MorJJ6p7ZA9fcL_Afi?usp=drive_link" target="_blank">View Samples in Drive →</a>
+                    </div>
+                </div>
+            </div>
+
+            <br>
+            <div class="drive-banner">
+                <div>
+                    <h3 style="margin-bottom: 0.3rem;">Complete Design Showcase Folder</h3>
+                    <p style="color: #cbd5e1; font-size: 0.92rem;">Browse all high-resolution posters, logos, social media creatives, and client work in one folder.</p>
+                </div>
+                <a href="https://drive.google.com/drive/folders/1zmSeYaFFmMcXJ1MorJJ6p7ZA9fcL_Afi?usp=drive_link" target="_blank" class="btn primary">View Full Drive Portfolio →</a>
             </div>
         </section>
 
         <section id="skills">
-            <h2>Skills & Tools</h2>
+            <h2>Design Skills & Tools</h2>
             <div class="skills-wrap">
-                <span class="skill">Quality Assurance</span>
-                <span class="skill">Test Case Planning</span>
-                <span class="skill">HTML & CSS</span>
-                <span class="skill">Git & GitHub</span>
-                <span class="skill">Documentation</span>
-                <span class="skill">Communication</span>
+                <span class="skill">Brand Identity & Logos</span>
+                <span class="skill">Social Media Design</span>
+                <span class="skill">Posters & Flyers</span>
+                <span class="skill">Typography & Color Theory</span>
+                <span class="skill">Photo Retouching</span>
+                <span class="skill">Adobe Photoshop</span>
+                <span class="skill">Adobe Illustrator</span>
+                <span class="skill">Canva Pro</span>
+                <span class="skill">Figma / UI Layouts</span>
+                <span class="skill">Print & Packaging Mockups</span>
             </div>
         </section>
 
-        <section id="education">
-            <h2>Education & Background</h2>
+        <section id="experience">
+            <h2>Creative Background</h2>
             <div class="item">
-                <h3>Academic & Professional Background</h3>
-                <span>2023 – Present</span>
-                <p>Focused on continuous learning, structured execution, and building practical digital work.</p>
+                <h3>Freelance & Digital Graphic Designer</h3>
+                <span>2024 – Present</span>
+                <p>Designed visual assets for social media campaigns, digital storefronts, promotional events, and brand refreshes with consistent visual aesthetics and fast turnaround.</p>
             </div>
         </section>
 
         <section id="contact">
-            <h2>Contact</h2>
+            <h2>Get In Touch</h2>
             <div class="item">
-                <p>Connect with me directly through my profile link: <a href="PASTE_YOUR_LINK_HERE" target="_blank" style="color: #38bdf8;">PASTE_YOUR_LINK_HERE</a></p>
+                <p>Available for freelance graphic design projects, social media branding, and creative collaborations. View my complete portfolio folder on <a href="https://drive.google.com/drive/folders/1zmSeYaFFmMcXJ1MorJJ6p7ZA9fcL_Afi?usp=drive_link" target="_blank" style="color: #f472b6; font-weight: 600;">Google Drive</a>.</p>
             </div>
         </section>
 
         <footer>
-            © 2026 Tayyaba Ashraf • Hosted on GitHub Pages
+            © 2026 Tayyaba Ashraf • Graphic Designer Portfolio
         </footer>
     </div>
 </body>
